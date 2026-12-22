@@ -350,7 +350,7 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 </div>
 <form class="lead-form" id="leadForm">
 <h3>Get Your Free Profile Audit</h3>
-<p>Takes just 30 seconds. Your details will reach us directly on WhatsApp.</p>
+<p>Takes just 30 seconds. Your details will reach us directly.</p>
 <div class="form-grid">
 <div><label for="lf-name">Your Name *</label><input id="lf-name" required placeholder="e.g. Rahul Sharma"></div>
 <div><label for="lf-business">Business Name *</label><input id="lf-business" required placeholder="e.g. Sharma Cafe"></div>
@@ -378,7 +378,7 @@ b.onclick=()=>l.classList.toggle('open');l.querySelectorAll('a').forEach(a=>a.on
 const t=document.getElementById('track');t.innerHTML+=t.innerHTML;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.getElementById('leadForm').addEventListener('submit',function(e){e.preventDefault();var v=function(id){return document.getElementById(id).value.trim()};var t='Hi GrowSet Digital! I just filled the free profile audit form on your website.%0A%0AName: '+encodeURIComponent(v('lf-name'))+'%0ABusiness: '+encodeURIComponent(v('lf-business'))+'%0AWhatsApp: '+encodeURIComponent(v('lf-phone'))+'%0AService: '+encodeURIComponent(v('lf-service'))+(v('lf-msg')?'%0AMessage: '+encodeURIComponent(v('lf-msg')):'');window.open('https://wa.me/918005396998?text='+t,'_blank')});
+document.getElementById('leadForm').addEventListener('submit',function(e){e.preventDefault();var v=function(id){return document.getElementById(id).value.trim()};var b=this.querySelector('button');b.disabled=true;b.textContent='Submitting...';var d=new URLSearchParams({name:v('lf-name'),business:v('lf-business'),phone:v('lf-phone'),service:v('lf-service'),message:v('lf-msg')});fetch('https://script.google.com/macros/s/AKfycbz7ksvu9Kxk1Rqxp4lIdQCC72SeaX4sVr5yXst9lrOIdcXElB1eL2a8LBqXZaHqJlj4/exec',{method:'POST',mode:'no-cors',body:d}).then(function(){b.textContent='Submitted! We will contact you soon.';document.getElementById('leadForm').reset()}).catch(function(){b.disabled=false;b.textContent='Submit — Get My Free Audit';alert('Something went wrong. Please try WhatsApp.')})});
 document.querySelectorAll('video').forEach(function(v){v.addEventListener('play',function(){document.querySelectorAll('video').forEach(function(o){if(o!==v)o.pause()})})});
 const tb=document.getElementById('topBtn');addEventListener('scroll',()=>tb.classList.toggle('show',scrollY>600));tb.onclick=()=>scrollTo({top:0,behavior:'smooth'});
 document.querySelectorAll('.tcard').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='translateY(-8px) rotateX('+(-y*6)+'deg) rotateY('+(x*6)+'deg)'});c.addEventListener('mouseleave',function(){c.style.transform=''})});
