@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GrowSet Digital — Social Media Management Agency, Gomti Nagar Lucknow</title>
-<meta name="description" content="GrowSet Digital is a social media management agency in Gomti Nagar, Lucknow. Reels, content shoot, Instagram management and websites for restaurants, clinics and stores.">
+<title>GrowSet Digital — Social Media &amp; Digital Marketing Agency, Gomti Nagar Lucknow</title>
+<meta name="description" content="GrowSet Digital is a social media and digital marketing agency in Gomti Nagar, Lucknow. Reels, content shoot, Instagram management, digital marketing and websites for restaurants, clinics and stores.">
 <link rel="icon" href="assets/logo-square.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -42,11 +42,11 @@ header{position:fixed;inset:0 0 auto;z-index:60;background:rgba(255,248,239,.86)
 .pill i{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:pulse 1.6s infinite}
 @keyframes pulse{50%{transform:scale(1.55);opacity:.55}}
 .hero h1{font-size:clamp(2.75rem,6vw,4.65rem);font-weight:800;margin:24px 0 20px}
-.hero h1 .hl{position:relative;white-space:nowrap}
+.hero h1 .hl{position:relative;white-space:nowrap;font-size:inherit;font-weight:inherit;text-align:left}
 .hero h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;background:var(--yellow);z-index:-1;transform:rotate(-1.2deg);border-radius:4px}
 .lead{color:var(--muted);font-size:1.17rem;max-width:580px}
 .lead b{color:var(--ink)}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0 34px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0;background:none;text-align:left}
 .trust{display:flex;gap:12px;flex-wrap:wrap}
 .trust span{background:#fff;border:1px solid rgba(23,18,33,.12);padding:.48rem .9rem;border-radius:999px;font-weight:700;font-size:.88rem}
 .trust span:nth-child(1){color:var(--orange)}.trust span:nth-child(2){color:var(--purple)}.trust span:nth-child(3){color:var(--teal)}
@@ -202,11 +202,18 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 .tcard:hover .tags span{transform:translateY(-2px);border-color:rgba(23,18,33,.35)}
 .tcard.reveal{transition:opacity .7s ease,transform .7s ease}
 .grid .tcard:nth-child(2).reveal{transition-delay:.12s}.grid .tcard:nth-child(3).reveal{transition-delay:.24s}
+
+/* video custom controls */
+.vwrap{position:relative;display:block}
+.vwrap video{display:block;width:100%}
+.reel .vwrap{position:absolute;inset:0}
+.reel .vwrap video{height:100%;object-fit:cover}
+
 </style></head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#top"><img class="logo-wm" src="assets/logo-wordmark.png" alt="GrowSet Digital logo"></a>
-<nav class="links" id="links"><a href="#team">Team</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#packages">Packages</a><a href="#contact">Contact</a></nav>
+<nav class="links" id="links"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#packages">Packages</a><a href="#contact">Contact</a></nav>
 <a class="btn btn-main" href="https://wa.me/918005396998?text=Hi%20GrowSet%20Digital%2C%20I%20want%20a%20free%20Instagram%20profile%20audit%20for%20my%20business." target="_blank" rel="noopener">Free Profile Audit</a>
 <button class="burger" id="burger" aria-label="Menu">☰</button></div></header>
 
@@ -214,39 +221,24 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 <section class="hero"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
 <div class="wrap hero-grid">
 <div>
-<span class="pill"><i></i> Social Media Management Agency · Gomti Nagar, Lucknow</span>
+<span class="pill"><i></i> Social Media &amp; Digital Marketing Agency · Gomti Nagar, Lucknow</span>
 <h1>We make local brands <span class="hl">impossible</span> to <span class="grad">scroll past.</span></h1>
-<p class="lead"><b>GrowSet Digital</b> is the social media team behind restaurants, clinics and stores that want more than likes — <b>reels people watch, profiles people trust, and enquiries that turn into customers.</b></p>
+<p class="lead"><b>GrowSet Digital</b> is the social media and digital marketing team behind restaurants, clinics and stores that want more than likes — <b>reels people watch, profiles people trust, and enquiries that turn into customers.</b></p>
 <div class="cta">
 <a class="btn btn-main" href="https://wa.me/918005396998?text=Hi%20GrowSet%20Digital%2C%20I%20want%20a%20free%20Instagram%20profile%20audit%20for%20my%20business." target="_blank" rel="noopener">Get Free Instagram Audit →</a>
-<a class="btn btn-line" href="#team">Meet The Team</a></div>
+<a class="btn btn-line" href="#services">See What We Do</a></div>
 <div class="trust"><span>🎬 Shoot · Edit · Post</span><span>📍 Local Lucknow Team</span><span>🚀 Strategy to Execution</span></div>
 </div>
 <div class="collage">
-<div class="ring"></div>
-<div class="phone"><video autoplay muted loop playsinline preload="metadata" poster="assets/poster-ig-starbucks.jpg" src="assets/video-ig-starbucks.mp4"></video><div class="phone-bar"><span>@growsetdigital</span><span>♥ ▶</span></div></div>
+<div class="hl-ring"></div>
+<div class="phone"><span class="vwrap"><video class="hero-video" disablePictureInPicture autoplay muted loop playsinline preload="metadata" poster="assets/poster-ig-starbucks.jpg" src="assets/video-ig-starbucks.mp4"></video></span><div class="phone-bar"><span>@growsetdigital</span><span>♥ ▶</span></div></div>
 <div class="chip chip1">🎥 Reels That Stop Thumbs<small>Shoot + edit + post</small></div>
 <div class="chip chip2">📈 Profiles That Convert<small>Viewers → enquiries</small></div>
 <div class="chip chip3">Restaurants · Clinics · Stores<small>Built for local businesses</small></div>
 </div>
 </div></section>
 
-<div class="marquee"><div class="track" id="track"><span>SOCIAL MEDIA MANAGEMENT ✦</span><span>REELS &amp; CONTENT SHOOT ✦</span><span>WEBSITE DESIGN ✦</span><span>BRAND PRESENCE ✦</span><span>CONTENT STRATEGY ✦</span><span>GRAPHIC DESIGN ✦</span></div></div>
-
-<section class="team" id="team"><div class="wrap">
-<div class="sec-head reveal"><span class="eyebrow">Meet The Team</span><h2>Small team. <span class="grad">Big creative energy.</span></h2>
-<p>Strategy, creative production and execution — the three people who will personally work on your brand.</p></div>
-<div class="grid g3">
-<article class="tcard reveal"><div class="ph"><img src="assets/ansh.jpg" alt="Ansh"><span class="tbadge">Founder</span></div><div class="tbody"><h3>Ansh</h3><div class="role r1">Founder &amp; Business Strategist</div>
-<p>Leads business strategy, client relationships and business development — understanding client goals, finding growth opportunities and building digital strategies that strengthen online presence.</p>
-<div class="tags"><span>Business Strategy</span><span>Client Relationships</span><span>Business Development</span><span>Digital Marketing</span><span>AI Solutions</span></div></div></article>
-<article class="tcard reveal"><div class="ph"><img src="assets/rishi.jpg" alt="Rishi"><span class="tbadge">Creative Head</span></div><div class="tbody"><h3>Rishi</h3><div class="role r2">Head of Creative &amp; Content Production</div>
-<p>Leads creative direction and content production — transforming business ideas into engaging visual content through professional editing, storytelling and high-quality video production.</p>
-<div class="tags"><span>Creative Direction</span><span>Video Production</span><span>Photography</span><span>Reels</span><span>Visual Storytelling</span></div></div></article>
-<article class="tcard reveal"><div class="ph"><img src="assets/shubh.jpg" alt="Shubh"><span class="tbadge">Editing Pro</span></div><div class="tbody"><h3>Shubh</h3><div class="role r3">Digital Content &amp; Editing Executive</div>
-<p>Drives execution of digital content and creative projects — video editing, graphic design, content preparation and quality consistency across client platforms.</p>
-<div class="tags"><span>Video Editing</span><span>Graphic Design</span><span>Social Creatives</span><span>Content Execution</span><span>AI-Assisted Creation</span></div></div></article>
-</div></div></section>
+<div class="marquee"><div class="track" id="track"><span>SOCIAL MEDIA &amp; DIGITAL MARKETING ✦</span><span>REELS &amp; CONTENT SHOOT ✦</span><span>WEBSITE DESIGN ✦</span><span>BRAND PRESENCE ✦</span><span>CONTENT STRATEGY ✦</span><span>GRAPHIC DESIGN ✦</span></div></div>
 
 <section id="services"><div class="wrap">
 <div class="sec-head reveal"><span class="eyebrow">What We Do</span><h2>Everything your business needs to <span class="grad">grow online</span></h2>
@@ -254,8 +246,8 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 <div class="grid g2">
 <article class="scard s1 reveal"><div class="ico">📱</div><h3>Social Media Management</h3><p>Complete Instagram handling — monthly content calendar, posts, captions, stories and consistent posting that keeps your business visible every single day.</p><div class="tags"><span>Content Calendar</span><span>Posts &amp; Captions</span><span>Stories</span></div></article>
 <article class="scard s2 reveal"><div class="ico">🎬</div><h3>Content Creation &amp; Production</h3><p>We come to your restaurant, clinic or store, shoot professional reels and photos, and edit them into content people actually stop and watch.</p><div class="tags"><span>Reels Shoot</span><span>Video Editing</span><span>Photography</span></div></article>
-<article class="scard s3 reveal"><div class="ico">💻</div><h3>Website Design</h3><p>Fast, mobile-first websites showing your menu, services, location and WhatsApp button clearly — so visitors become calls and enquiries.</p><div class="tags"><span>Business Websites</span><span>Landing Pages</span><span>WhatsApp Enquiry</span></div></article>
-<article class="scard s4 reveal"><div class="ico">✨</div><h3>Complete Digital Presence</h3><p>Instagram setup, Google profile, brand creatives and backend systems — one professional identity everywhere your customer finds you.</p><div class="tags"><span>Instagram Setup</span><span>Google Profile</span><span>Brand Creatives</span></div></article>
+<article class="scard s3 reveal"><div class="ico">📣</div><h3>Digital Marketing</h3><p>Google profile, local campaigns and ads that put your business in front of nearby customers searching for exactly what you offer.</p><div class="tags"><span>Google Profile</span><span>Local Ads</span><span>Campaigns</span></div></article>
+<article class="scard s4 reveal"><div class="ico">✨</div><h3>Complete Digital Presence &amp; Website Design</h3><p>Fast, mobile-first websites and one professional identity everywhere — menu, services, location and WhatsApp enquiry, all in one place.</p><div class="tags"><span>Business Websites</span><span>Instagram Setup</span><span>Brand Creatives</span></div></article>
 </div></div></section>
 
 <section class="dark"><div class="wrap">
@@ -272,9 +264,9 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 <p>Our latest reels, videos and website projects will be showcased here — this space is being filled with fresh work. Ask us on WhatsApp to see samples meanwhile.</p></div>
 <h3 class="work-sub">🎬 Reels &amp; Video Work</h3>
 <div class="grid g3">
-<div class="vcard reveal"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" onclick="this.paused?this.play():this.pause()" poster="assets/poster-clothing.jpg" src="assets/video-clothing.mp4"></video><div class="vbody"><b>Clothing Reel</b><p>Ethnic wear showcase reel for a clothing store.</p></div></div>
-<div class="vcard reveal"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" onclick="this.paused?this.play():this.pause()" poster="assets/poster-malabar.jpg" src="assets/video-malabar.mp4"></video><div class="vbody"><b>Malabar Diamonds</b><p>Jewellery showcase reel with premium product shots.</p></div></div>
-<div class="vcard reveal"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" onclick="this.paused?this.play():this.pause()" poster="assets/poster-gym.jpg" src="assets/video-gym.mp4"></video><div class="vbody"><b>Muscle Mansion Gym</b><p>High-energy gym reel made to stop the scroll.</p></div></div></div>
+<div class="vcard reveal"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-clothing.jpg" src="assets/video-clothing.mp4"></video></span><div class="vbody"><b>Clothing Reel</b><p>Ethnic wear showcase reel for a clothing store.</p></div></div>
+<div class="vcard reveal"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-malabar.jpg" src="assets/video-malabar.mp4"></video></span><div class="vbody"><b>Malabar Diamonds</b><p>Jewellery showcase reel with premium product shots.</p></div></div>
+<div class="vcard reveal"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-gym.jpg" src="assets/video-gym.mp4"></video></span><div class="vbody"><b>Muscle Mansion Gym</b><p>High-energy gym reel made to stop the scroll.</p></div></div></div>
 <h3 class="work-sub">💻 Website Work</h3>
 <div class="grid g3">
 <a class="pcard reveal" href="https://nooraya-jewels-demo.ansh-digitalspace.workers.dev/" target="_blank" rel="noopener"><img class="shot" src="assets/shot-nooraya.jpg" alt="Website homepage preview" loading="lazy"><div class="pbody"><b>Nooraya Jewels</b><p>Elegant jewellery website with a premium look and collection showcase.</p><span class="visit">Visit Website →</span></div></a>
@@ -302,14 +294,13 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 <a class="hl" href="#services"><i>📱</i>Services</a>
 <a class="hl" href="#packages"><i>🎁</i>Packages</a>
 <a class="hl" href="#work"><i>🎬</i>Our Work</a>
-<a class="hl" href="#team"><i>👥</i>Team</a>
 <a class="hl" href="#contact"><i>📍</i>Lucknow</a>
 </div>
 <div class="reels">
-<div class="reel"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" onclick="this.paused?this.play():this.pause()" poster="assets/poster-ig-starbucks.jpg" src="assets/video-ig-starbucks.mp4"></video><span>Coffee Animation Edit<small>Animated brand reel</small></span></div>
-<div class="reel"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" onclick="this.paused?this.play():this.pause()" poster="assets/poster-ig-coffee.jpg" src="assets/video-ig-coffee.mp4"></video><span>Your Daily Coffee Escape<small>Coffee shop reel</small></span></div>
-<div class="reel"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" onclick="this.paused?this.play():this.pause()" poster="assets/poster-ig-cafe.jpg" src="assets/video-ig-cafe.mp4"></video><span>Cafe Ambience<small>Restaurant &amp; cafe content</small></span></div>
-<div class="reel"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" onclick="this.paused?this.play():this.pause()" poster="assets/poster-ig-hotel.jpg" src="assets/video-ig-hotel.mp4"></video><span>Hotel Showcase<small>Hospitality reel</small></span></div>
+<div class="reel"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-starbucks.jpg" src="assets/video-ig-starbucks.mp4"></video></span><span>Coffee Animation Edit<small>Animated brand reel</small></span></div>
+<div class="reel"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-coffee.jpg" src="assets/video-ig-coffee.mp4"></video></span><span>Your Daily Coffee Escape<small>Coffee shop reel</small></span></div>
+<div class="reel"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-cafe.jpg" src="assets/video-ig-cafe.mp4"></video></span><span>Cafe Ambience<small>Restaurant &amp; cafe content</small></span></div>
+<div class="reel"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-hotel.jpg" src="assets/video-ig-hotel.mp4"></video></span><span>Hotel Showcase<small>Hospitality reel</small></span></div>
 </div>
 <p class="ig-note">New reels are being shot — follow us so you don't miss the relaunch 🚀</p>
 </div></div></section>
@@ -355,7 +346,7 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 <div><label for="lf-name">Your Name *</label><input id="lf-name" required placeholder="e.g. Rahul Sharma"></div>
 <div><label for="lf-business">Business Name *</label><input id="lf-business" required placeholder="e.g. Sharma Cafe"></div>
 <div><label for="lf-phone">WhatsApp Number *</label><input id="lf-phone" type="tel" required placeholder="e.g. 98765 43210"></div>
-<div><label for="lf-service">Which Service Are You Interested In?</label><select id="lf-service"><option>Social Media Management</option><option>Reels &amp; Content Shoot</option><option>Website Design</option><option>Complete Digital Presence</option><option>Not Sure Yet</option></select></div>
+<div><label for="lf-service">Which Service Are You Interested In?</label><select id="lf-service"><option>Social Media Management</option><option>Reels &amp; Content Shoot</option><option>Digital Marketing</option><option>Complete Digital Presence &amp; Website Design</option><option>Not Sure Yet</option></select></div>
 <div class="full"><label for="lf-msg">Anything Else We Should Know? (Optional)</label><textarea id="lf-msg" rows="3" placeholder="e.g. My cafe is in Gomti Nagar and I want more customers from Instagram"></textarea></div>
 </div>
 <button class="btn btn-main" type="submit">Submit — Get My Free Audit</button>
@@ -365,9 +356,9 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 <footer><div class="wrap">
 <div class="foot">
 <a class="brand" href="#top"><img class="logo-wm" src="assets/logo-wordmark-white.png" alt="GrowSet Digital logo"></a>
-<div><a href="#team">Team</a> · <a href="#services">Services</a> · <a href="#work">Our Work</a> · <a href="#packages">Packages</a></div>
+<div> · <a href="#services">Services</a> · <a href="#work">Our Work</a> · <a href="#packages">Packages</a></div>
 <div>Gomti Nagar, Lucknow, India</div></div>
-<div class="copy"><span>© <span id="yr"></span> GrowSet Digital. All rights reserved.</span><span>Social Media · Reels · Website</span></div>
+<div class="copy"><span>© <span id="yr"></span> GrowSet Digital. All rights reserved.</span><span>Social Media · Digital Marketing · Website</span></div>
 </div></footer>
 <button class="topbtn" id="topBtn" aria-label="Back to top" title="Back to top">↑</button>
 <a class="wa" href="https://wa.me/918005396998?text=Hi%20GrowSet%20Digital%2C%20I%20want%20to%20grow%20my%20business%20online." target="_blank" rel="noopener">💬 WhatsApp Us</a>
@@ -379,7 +370,16 @@ const t=document.getElementById('track');t.innerHTML+=t.innerHTML;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.getElementById('leadForm').addEventListener('submit',function(e){e.preventDefault();var v=function(id){return document.getElementById(id).value.trim()};var b=this.querySelector('button');b.disabled=true;b.textContent='Submitting...';var d=new URLSearchParams({name:v('lf-name'),business:v('lf-business'),phone:v('lf-phone'),service:v('lf-service'),message:v('lf-msg')});fetch('https://script.google.com/macros/s/AKfycbz7ksvu9Kxk1Rqxp4lIdQCC72SeaX4sVr5yXst9lrOIdcXElB1eL2a8LBqXZaHqJlj4/exec',{method:'POST',mode:'no-cors',body:d}).then(function(){b.textContent='Submitted! We will contact you soon.';document.getElementById('leadForm').reset()}).catch(function(){b.disabled=false;b.textContent='Submit — Get My Free Audit';alert('Something went wrong. Please try WhatsApp.')})});
-document.querySelectorAll('video').forEach(function(v){v.addEventListener('play',function(){document.querySelectorAll('video').forEach(function(o){if(o!==v)o.pause()})})});
+var heroVideo=document.querySelector('video.hero-video');
+if(heroVideo){heroVideo.muted=true;var hp=heroVideo.play();if(hp&&hp.catch)hp.catch(function(){});}
+document.querySelectorAll('video[controls]').forEach(function(v){
+  v.addEventListener('play',function(){document.querySelectorAll('video[controls]').forEach(function(o){if(o!==v)o.pause()})});
+  v.addEventListener('click',function(e){
+    var r=v.getBoundingClientRect();
+    if(e.clientY>r.bottom-56)return; /* native control bar: let browser handle it, no double toggle */
+    if(v.paused){v.play();}else{v.pause();}
+  });
+});
 const tb=document.getElementById('topBtn');addEventListener('scroll',()=>tb.classList.toggle('show',scrollY>600));tb.onclick=()=>scrollTo({top:0,behavior:'smooth'});
-document.querySelectorAll('.tcard').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='translateY(-8px) rotateX('+(-y*6)+'deg) rotateY('+(x*6)+'deg)'});c.addEventListener('mouseleave',function(){c.style.transform=''})});
+
 </script></body></html>
