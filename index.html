@@ -204,15 +204,16 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 
 /* video custom controls */
 .vwrap{position:relative;display:block}
-.vwrap video{display:block;width:100%}
-/* fix: .reel span rule also matched span.vwrap, making video click-through; re-enable clicks on video, keep caption/overlay click-through and clear of native controls */
+.vwrap video{display:block;width:100%;cursor:pointer}
+/* no native controls (Sir: only center indicator); caption/overlay click-through, video receives clicks */
 .reel .vwrap{position:absolute;inset:0;pointer-events:auto;z-index:1}
 .reel .vwrap video{height:100%;object-fit:cover;pointer-events:auto}
-.reel>span:not(.vwrap){margin-bottom:52px}
-.reel::after{bottom:52px;height:38%;z-index:1}
+.reel>span:not(.vwrap){margin-bottom:0;padding-right:42px}
+.reel::after{bottom:0;height:45%;z-index:1}
 /* center play/pause indicator (YouTube-style), never blocks clicks */
 .vwrap .vflash{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.85);width:58px;height:58px;border-radius:50%;background:rgba(23,18,33,.55);color:#fff;display:grid;place-items:center;font-size:1.25rem;pointer-events:none;opacity:0;transition:opacity .35s ease,transform .35s ease;z-index:4}
 .vwrap .vflash.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.vwrap .vmute{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(23,18,33,.55);color:#fff;display:grid;place-items:center;font-size:.95rem;cursor:pointer;z-index:5;padding:0}
 
 </style></head>
 <body>
@@ -269,9 +270,9 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 <p>Our latest reels, videos and website projects will be showcased here — this space is being filled with fresh work. Ask us on WhatsApp to see samples meanwhile.</p></div>
 <h3 class="work-sub">🎬 Reels &amp; Video Work</h3>
 <div class="grid g3">
-<div class="vcard reveal"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-clothing.jpg" src="assets/video-clothing.mp4"></video></span><div class="vbody"><b>Clothing Reel</b><p>Ethnic wear showcase reel for a clothing store.</p></div></div>
-<div class="vcard reveal"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-malabar.jpg" src="assets/video-malabar.mp4"></video></span><div class="vbody"><b>Malabar Diamonds</b><p>Jewellery showcase reel with premium product shots.</p></div></div>
-<div class="vcard reveal"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-gym.jpg" src="assets/video-gym.mp4"></video></span><div class="vbody"><b>Muscle Mansion Gym</b><p>High-energy gym reel made to stop the scroll.</p></div></div></div>
+<div class="vcard reveal"><span class="vwrap"><video disablePictureInPicture playsinline preload="metadata" poster="assets/poster-clothing.jpg" src="assets/video-clothing.mp4"></video></span><div class="vbody"><b>Clothing Reel</b><p>Ethnic wear showcase reel for a clothing store.</p></div></div>
+<div class="vcard reveal"><span class="vwrap"><video disablePictureInPicture playsinline preload="metadata" poster="assets/poster-malabar.jpg" src="assets/video-malabar.mp4"></video></span><div class="vbody"><b>Malabar Diamonds</b><p>Jewellery showcase reel with premium product shots.</p></div></div>
+<div class="vcard reveal"><span class="vwrap"><video disablePictureInPicture playsinline preload="metadata" poster="assets/poster-gym.jpg" src="assets/video-gym.mp4"></video></span><div class="vbody"><b>Muscle Mansion Gym</b><p>High-energy gym reel made to stop the scroll.</p></div></div></div>
 <h3 class="work-sub">💻 Website Work</h3>
 <div class="grid g3">
 <a class="pcard reveal" href="https://nooraya-jewels-demo.ansh-digitalspace.workers.dev/" target="_blank" rel="noopener"><img class="shot" src="assets/shot-nooraya.jpg" alt="Website homepage preview" loading="lazy"><div class="pbody"><b>Nooraya Jewels</b><p>Elegant jewellery website with a premium look and collection showcase.</p><span class="visit">Visit Website →</span></div></a>
@@ -302,10 +303,10 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 <a class="hl" href="#contact"><i>📍</i>Lucknow</a>
 </div>
 <div class="reels">
-<div class="reel"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-starbucks.jpg" src="assets/video-ig-starbucks.mp4"></video></span><span>Coffee Animation Edit<small>Animated brand reel</small></span></div>
-<div class="reel"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-coffee.jpg" src="assets/video-ig-coffee.mp4"></video></span><span>Your Daily Coffee Escape<small>Coffee shop reel</small></span></div>
-<div class="reel"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-cafe.jpg" src="assets/video-ig-cafe.mp4"></video></span><span>Cafe Ambience<small>Restaurant &amp; cafe content</small></span></div>
-<div class="reel"><span class="vwrap"><video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-hotel.jpg" src="assets/video-ig-hotel.mp4"></video></span><span>Hotel Showcase<small>Hospitality reel</small></span></div>
+<div class="reel"><span class="vwrap"><video disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-starbucks.jpg" src="assets/video-ig-starbucks.mp4"></video></span><span>Coffee Animation Edit<small>Animated brand reel</small></span></div>
+<div class="reel"><span class="vwrap"><video disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-coffee.jpg" src="assets/video-ig-coffee.mp4"></video></span><span>Your Daily Coffee Escape<small>Coffee shop reel</small></span></div>
+<div class="reel"><span class="vwrap"><video disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-cafe.jpg" src="assets/video-ig-cafe.mp4"></video></span><span>Cafe Ambience<small>Restaurant &amp; cafe content</small></span></div>
+<div class="reel"><span class="vwrap"><video disablePictureInPicture playsinline preload="metadata" poster="assets/poster-ig-hotel.jpg" src="assets/video-ig-hotel.mp4"></video></span><span>Hotel Showcase<small>Hospitality reel</small></span></div>
 </div>
 <p class="ig-note">New reels are being shot — follow us so you don't miss the relaunch 🚀</p>
 </div></div></section>
@@ -377,18 +378,19 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.getElementById('leadForm').addEventListener('submit',function(e){e.preventDefault();var v=function(id){return document.getElementById(id).value.trim()};var b=this.querySelector('button');b.disabled=true;b.textContent='Submitting...';var d=new URLSearchParams({name:v('lf-name'),business:v('lf-business'),phone:v('lf-phone'),service:v('lf-service'),message:v('lf-msg')});fetch('https://script.google.com/macros/s/AKfycbz7ksvu9Kxk1Rqxp4lIdQCC72SeaX4sVr5yXst9lrOIdcXElB1eL2a8LBqXZaHqJlj4/exec',{method:'POST',mode:'no-cors',body:d}).then(function(){b.textContent='Submitted! We will contact you soon.';document.getElementById('leadForm').reset()}).catch(function(){b.disabled=false;b.textContent='Submit — Get My Free Audit';alert('Something went wrong. Please try WhatsApp.')})});
 var heroVideo=document.querySelector('video.hero-video');
 if(heroVideo){heroVideo.muted=true;var hp=heroVideo.play();if(hp&&hp.catch)hp.catch(function(){});}
-document.querySelectorAll('video[controls]').forEach(function(v){
+document.querySelectorAll('video:not(.hero-video)').forEach(function(v){
   var flash=document.createElement('span');flash.className='vflash';flash.textContent='▶';v.parentElement.appendChild(flash);
   var flashTimer=null;
   function showFlash(symbol,stay){flash.textContent=symbol;flash.classList.add('show');clearTimeout(flashTimer);if(!stay){flashTimer=setTimeout(function(){flash.classList.remove('show')},650);}}
   showFlash('▶',true);
-  v.addEventListener('play',function(){document.querySelectorAll('video[controls]').forEach(function(o){if(o!==v)o.pause()});showFlash('❚❚',false);});
+  var mute=document.createElement('button');mute.type='button';mute.className='vmute';mute.setAttribute('aria-label','Mute or unmute');mute.textContent='🔊';v.parentElement.appendChild(mute);
+  mute.addEventListener('click',function(e){e.stopPropagation();v.muted=!v.muted;mute.textContent=v.muted?'🔇':'🔊';});
+  v.addEventListener('play',function(){document.querySelectorAll('video:not(.hero-video)').forEach(function(o){if(o!==v)o.pause()});showFlash('❚❚',false);});
   v.addEventListener('pause',function(){showFlash('▶',true);});
-  /* No custom click-toggle: with native controls, the browser itself toggles
-     play/pause when the video is clicked/tapped. A JS handler doing the same
-     caused a double toggle (play then instantly pause), so center clicks
-     appeared to do nothing. Overlay/caption are pointer-events:none, so the
-     click reaches the video and the single native toggle works. */
+  /* Native controls removed (only center indicator, per Sir), so the browser
+     no longer toggles on click — this handler is the single toggle: one click
+     = one play/pause, no double-toggle possible. */
+  v.addEventListener('click',function(){if(v.paused){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}else{v.pause();}});
 });
 const tb=document.getElementById('topBtn');addEventListener('scroll',()=>tb.classList.toggle('show',scrollY>600));tb.onclick=()=>scrollTo({top:0,behavior:'smooth'});
 
