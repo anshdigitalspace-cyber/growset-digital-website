@@ -206,8 +206,15 @@ footer .brand{color:#fff}.foot a:hover{color:var(--yellow)}
 /* video custom controls */
 .vwrap{position:relative;display:block}
 .vwrap video{display:block;width:100%}
-.reel .vwrap{position:absolute;inset:0}
-.reel .vwrap video{height:100%;object-fit:cover}
+/* fix: .reel span rule also matched span.vwrap, making video click-through; re-enable clicks on video, keep caption/overlay click-through and clear of native controls */
+.reel .vwrap{position:absolute;inset:0;pointer-events:auto;z-index:1}
+.reel .vwrap video{height:100%;object-fit:cover;pointer-events:auto}
+.reel>span:not(.vwrap){margin-bottom:52px}
+.reel::before{z-index:3}
+.reel::after{bottom:52px;height:38%;z-index:1}
+/* center play/pause indicator (YouTube-style), never blocks clicks */
+.vwrap .vflash{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.85);width:58px;height:58px;border-radius:50%;background:rgba(23,18,33,.55);color:#fff;display:grid;place-items:center;font-size:1.25rem;pointer-events:none;opacity:0;transition:opacity .35s ease,transform .35s ease;z-index:4}
+.vwrap .vflash.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
 
 </style></head>
 <body>
@@ -373,7 +380,12 @@ document.getElementById('leadForm').addEventListener('submit',function(e){e.prev
 var heroVideo=document.querySelector('video.hero-video');
 if(heroVideo){heroVideo.muted=true;var hp=heroVideo.play();if(hp&&hp.catch)hp.catch(function(){});}
 document.querySelectorAll('video[controls]').forEach(function(v){
-  v.addEventListener('play',function(){document.querySelectorAll('video[controls]').forEach(function(o){if(o!==v)o.pause()})});
+  var flash=document.createElement('span');flash.className='vflash';flash.textContent='▶';v.parentElement.appendChild(flash);
+  var flashTimer=null;
+  function showFlash(symbol,stay){flash.textContent=symbol;flash.classList.add('show');clearTimeout(flashTimer);if(!stay){flashTimer=setTimeout(function(){flash.classList.remove('show')},650);}}
+  showFlash('▶',true);
+  v.addEventListener('play',function(){document.querySelectorAll('video[controls]').forEach(function(o){if(o!==v)o.pause()});showFlash('❚❚',false);});
+  v.addEventListener('pause',function(){showFlash('▶',true);});
   v.addEventListener('click',function(e){
     var r=v.getBoundingClientRect();
     if(e.clientY>r.bottom-56)return; /* native control bar: let browser handle it, no double toggle */
